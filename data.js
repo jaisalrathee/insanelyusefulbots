@@ -58,7 +58,7 @@ window.AGENTS = [
   {"name": "AutoGPT", "url": "https://agpt.co", "category": "Assistants & Platforms", "description": "Open-source platform for creating and running continuous AI agents."},
   {"name": "Cognosys", "url": "https://www.cognosys.ai", "category": "Assistants & Platforms", "description": "AI agents that automate research, workflows, and recurring business tasks."},
   {"name": "Beam AI", "url": "https://beam.ai", "category": "Assistants & Platforms", "description": "Agentic process automation — AI agents that run end-to-end operational workflows."},
-  {"name": "Ema", "url": "https://www.ema.co", "category": "Assistants & Platforms", "description": "Universal AI employee that automates work across roles and enterprise systems."},
+  {"name": "Ema", "url": "https://www.ema.ai", "category": "Assistants & Platforms", "description": "Agentic AI solutions for HR, IT and Finance: AI Employees that complete the work end to end in the systems your teams already use."},
   {"name": "MultiOn", "url": "https://www.multion.ai", "category": "Assistants & Platforms", "description": "AI agents that take actions on the web on your behalf via an API."},
   {"name": "Jasper", "url": "https://www.jasper.ai", "category": "Marketing & Content", "description": "AI platform and agents for marketing teams to create on-brand content at scale."},
   {"name": "Copy.ai", "url": "https://www.copy.ai", "category": "Marketing & Content", "description": "GTM AI platform with agents that automate marketing and sales content workflows."},

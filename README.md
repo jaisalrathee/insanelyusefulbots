@@ -108,7 +108,7 @@ A curated, **verified** directory of the best real **AI agents**, **Claude Agent
 - **[Cognosys](https://www.cognosys.ai)** — AI agents that automate research, workflows, and recurring business tasks.
 - **[CrewAI](https://www.crewai.com)** — Framework and platform for orchestrating multi-agent automations.
 - **[Dust](https://dust.tt)** — Platform for building and deploying custom AI agents on your company's data.
-- **[Ema](https://www.ema.co)** — Universal AI employee that automates work across roles and enterprise systems.
+- **[Ema](https://www.ema.ai)** — Agentic AI solutions for HR, IT and Finance: AI Employees that complete the work end to end in the systems your teams already use.
 - **[Emergence AI](https://www.emergence.ai/)** — Agentic AI infrastructure for enterprises where agents can create other agents in real time; founded by IBM Research veterans.
 - **[Gemini](https://gemini.google.com)** — Google's multimodal AI assistant with agentic workflows across Workspace and the web.
 - **[Gumloop](https://www.gumloop.com/)** — No-code platform for building AI automations and agents with a visual canvas and reusable subflows. Y Combinator-backed.
